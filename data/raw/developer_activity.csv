@@ -1,0 +1,9 @@
+developer_id,timestamp,event_type,duration_minutes
+D001,2026-12-23 09:00:00,coding,45
+D001,2026-12-23 09:45:00,meeting,30
+D001,2026-12-23 10:15:00,coding,60
+D002,2026-12-23 09:10:00,coding,50
+D002,2026-12-23 10:00:00,break,15
+D002,2026-12-23 10:15:00,debugging,40
+D003,2026-12-23 09:30:00,coding,55
+D003,2026-12-23 10:25:00,meeting,25
