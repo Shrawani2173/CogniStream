@@ -1,0 +1,25 @@
+
+COGNISTREAM - DEVELOPER ACTIVITY DATA PROFILE
+
+Total Records: 8
+Total Columns: 4
+Unique Developers: 3
+Missing Values: 0
+Duplicate Records: 0
+Total Activity Duration: 320 minutes
+
+Earliest Activity: 2026-12-23 09:00:00
+Latest Activity: 2026-12-23 10:25:00
+
+Activity Distribution:
+shape: (4, 2)
+┌────────────┬───────┐
+│ event_type ┆ count │
+│ ---        ┆ ---   │
+│ str        ┆ u32   │
+╞════════════╪═══════╡
+│ break      ┆ 1     │
+│ coding     ┆ 4     │
+│ debugging  ┆ 1     │
+│ meeting    ┆ 2     │
+└────────────┴───────┘
